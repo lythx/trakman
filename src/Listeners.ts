@@ -285,7 +285,7 @@ export class Listeners {
         const nextJb = MapService.jukebox[0]
         if (
           !config.keepQueueAfterLeave &&
-          nextJb.callerLogin !== undefined &&
+          nextJb?.callerLogin !== undefined &&
           PlayerService.get(nextJb.callerLogin) === undefined
         ) {
           droppedMap = nextJb as tm.EndMapInfo['droppedMap']
